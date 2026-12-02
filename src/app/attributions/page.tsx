@@ -8,7 +8,7 @@ import {
 export const metadata: Metadata = {
   title: "Image Attributions — MexiGo",
   description:
-    "Credits for Creative Commons and Unsplash-licensed images and icons used in the MexiGo app.",
+    "Credits for Creative Commons and Unsplash-licensed images and icons, and OpenStreetMap data, used in the MexiGo app.",
 };
 
 function AttributionCard({ attribution }: { attribution: Attribution }) {
@@ -20,6 +20,11 @@ function AttributionCard({ attribution }: { attribution: Attribution }) {
       <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
         by {attribution.author}
       </p>
+      {attribution.modified && (
+        <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-500">
+          {attribution.modified}
+        </p>
+      )}
       <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
         <a
           href={attribution.originalURL}
@@ -51,7 +56,8 @@ export default function Attributions() {
             The MexiGo app uses photos and icons licensed under Creative
             Commons and the Unsplash License. This page credits every
             author whose work we&apos;ve sourced, including a few photos not
-            yet placed in the app.
+            yet placed in the app, along with the open map data behind some
+            of our locations.
           </p>
         </div>
 
@@ -75,6 +81,29 @@ export default function Attributions() {
               <AttributionCard key={attribution.originalURL} attribution={attribution} />
             ))}
           </ul>
+        </section>
+
+        <section className="mt-10">
+          <h2 className="text-xl font-semibold text-zinc-900 dark:text-zinc-100">
+            Map Data
+          </h2>
+          <p className="mt-4 text-base leading-7 text-zinc-600 dark:text-zinc-400">
+            Location coordinates for some places in the app come from{" "}
+            <a
+              href="https://www.openstreetmap.org/copyright"
+              className="font-medium text-fire-brick hover:underline"
+            >
+              © OpenStreetMap contributors
+            </a>
+            , available under the{" "}
+            <a
+              href="https://opendatacommons.org/licenses/odbl/"
+              className="font-medium text-fire-brick hover:underline"
+            >
+              Open Database License
+            </a>
+            .
+          </p>
         </section>
       </div>
     </div>
