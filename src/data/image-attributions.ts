@@ -176,6 +176,7 @@ export const imageAttributions: Attribution[] = [
     originalURL: "https://commons.wikimedia.org/wiki/File:CraftsMktAllende.JPG",
     license: "CC BY-SA 4.0",
     licenseURL: "https://creativecommons.org/licenses/by-sa/4.0/",
+    modified: "Resized and compressed",
   },
   {
     title: "Fruit and vegetable stand inside “Coyoacán” Market",
@@ -184,6 +185,7 @@ export const imageAttributions: Attribution[] = [
       "https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_stand_inside_%E2%80%9CCoyoac%C3%A1n%E2%80%9D_Market.jpg",
     license: "CC BY-SA 4.0",
     licenseURL: "https://creativecommons.org/licenses/by-sa/4.0/",
+    modified: "Resized and compressed",
   },
   {
     title: "Sombreros charros",
@@ -191,6 +193,7 @@ export const imageAttributions: Attribution[] = [
     originalURL: "https://commons.wikimedia.org/wiki/File:Sombreros_charros.jpg",
     license: "CC BY-SA 4.0",
     licenseURL: "https://creativecommons.org/licenses/by-sa/4.0/",
+    modified: "Resized and compressed",
   },
   {
     title: "Mercado Roma",
@@ -199,6 +202,7 @@ export const imageAttributions: Attribution[] = [
       "https://commons.wikimedia.org/wiki/File:Mercado_Roma_(39701016555).jpg",
     license: "CC BY 2.0",
     licenseURL: "https://creativecommons.org/licenses/by/2.0/",
+    modified: "Resized and compressed",
   },
   {
     title: "Interior del Mercado de San Juan 01",
@@ -207,6 +211,7 @@ export const imageAttributions: Attribution[] = [
       "https://commons.wikimedia.org/wiki/File:Interior_del_Mercado_de_San_Juan_01.jpg",
     license: "CC BY-SA 4.0",
     licenseURL: "https://creativecommons.org/licenses/by-sa/4.0/",
+    modified: "Resized and compressed",
   },
   {
     title: "Mercado Benito juárez 2012-10-30 17-19-11",
@@ -215,6 +220,7 @@ export const imageAttributions: Attribution[] = [
       "https://commons.wikimedia.org/wiki/File:Mercado_Benito_ju%C3%A1rez_2012-10-30_17-19-11.jpg",
     license: "CC BY-SA 3.0",
     licenseURL: "https://creativecommons.org/licenses/by-sa/3.0/",
+    modified: "Resized and compressed",
   },
   {
     title:
@@ -224,6 +230,7 @@ export const imageAttributions: Attribution[] = [
       "https://commons.wikimedia.org/wiki/File:Mercado_20_de_noviembre_-_Oaxaca_de_Ju%C3%A1rez_-_1_-_Pasillo_de_las_Carnes_Asadas.jpg",
     license: "CC BY-SA 4.0",
     licenseURL: "https://creativecommons.org/licenses/by-sa/4.0/",
+    modified: "Resized and compressed",
   },
   {
     title: "Mercado 20 de noviembre - Oaxaca - 32",
@@ -240,6 +247,7 @@ export const imageAttributions: Attribution[] = [
       "https://commons.wikimedia.org/wiki/File:Puerto_Vallarta,_Mexico_-_March_2023_-_090.jpg",
     license: "CC BY-SA 4.0",
     licenseURL: "https://creativecommons.org/licenses/by-sa/4.0/",
+    modified: "Resized and compressed",
   },
   {
     title: "Mercado 28 Cancun, Mexico Julio 2012 - 01",
@@ -256,6 +264,7 @@ export const imageAttributions: Attribution[] = [
       "https://commons.wikimedia.org/wiki/File:Mercado_Coral_Negro_en_Canc%C3%BAn.jpg",
     license: "CC BY-SA 2.0",
     licenseURL: "https://creativecommons.org/licenses/by-sa/2.0/",
+    modified: "Resized and compressed",
   },
   {
     title: "Soumaya Museum",
