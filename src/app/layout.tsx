@@ -14,6 +14,9 @@ export const metadata: Metadata = {
   title: "MexiGo — Your Guide to Mexico",
   description:
     "MexiGo is the iOS app for exploring destinations, activities, attractions, events, golf, restaurants, and more across Mexico.",
+  itunes: {
+    appId: "6790981672",
+  },
 };
 
 export default function RootLayout({
