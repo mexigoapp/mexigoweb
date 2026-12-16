@@ -1,3 +1,6 @@
+const APP_STORE_URL =
+  "https://apps.apple.com/us/app/mexigo-travel/id6790981672";
+
 const features = [
   "Destinations",
   "Activities",
@@ -33,9 +36,14 @@ export default function Home() {
           ))}
         </ul>
 
-        <span className="rounded-full border border-fire-brick/30 bg-fire-brick/5 px-8 py-3 text-base font-semibold text-fire-brick">
-          Coming Soon to the App Store
-        </span>
+        <a
+          href={APP_STORE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-full bg-fire-brick px-8 py-3 text-base font-semibold text-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-fire-brick"
+        >
+          Download on the App Store
+        </a>
       </div>
     </div>
   );
